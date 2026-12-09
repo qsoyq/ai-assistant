@@ -121,8 +121,8 @@ class UsageStatsService:
             daily_cost_df = user_df.groupby("Day", as_index=False)[["Cost"]].sum().sort_values(by="Day")
             yield {
                 "user": str(user),
-                "daily_tokens": [{"day": str(row.Day), "tokens": int(row.Tokens)} for row in daily_tokens_df.itertuples(index=False)],  # type: ignore[arg-type]
-                "model_tokens": [{"model": str(row.Model), "tokens": int(row.Tokens)} for row in model_tokens_df.itertuples(index=False)],  # type: ignore[arg-type]
+                "daily_tokens": [{"day": str(row.Day), "tokens": int(row.Tokens)} for row in daily_tokens_df.itertuples(index=False)],  # type: ignore[arg-type, misc]
+                "model_tokens": [{"model": str(row.Model), "tokens": int(row.Tokens)} for row in model_tokens_df.itertuples(index=False)],  # type: ignore[arg-type, misc]
                 "model_cost": [{"model": str(row.Model), "cost": float(row.Cost)} for row in model_cost_df.itertuples(index=False)],  # type: ignore[arg-type]
                 "daily_cost": [{"day": str(row.Day), "cost": float(row.Cost)} for row in daily_cost_df.itertuples(index=False)],  # type: ignore[arg-type]
             }
