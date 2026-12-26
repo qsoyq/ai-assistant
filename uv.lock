@@ -99,7 +99,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "ai-assistant", extras = ["mcd", "oss", "freshrss", "docker", "cookies", "cursor", "telegram", "shell-env"], marker = "extra == 'all'" },
-    { name = "bashkit", marker = "sys_platform == 'win32' and extra == 'shell-env'", specifier = "==0.24.0" },
+    { name = "bashkit", marker = "sys_platform == 'win32' and extra == 'shell-env'", specifier = "==0.25.0" },
     { name = "browser-cookie3", marker = "extra == 'cookies'", specifier = ">=0.16.6" },
     { name = "cryptography", specifier = ">=50.0.0" },
     { name = "docker", marker = "extra == 'docker'", specifier = ">=7.2.0" },
@@ -281,12 +281,12 @@ wheels = [
 
 [[package]]
 name = "bashkit"
-version = "0.24.0"
+version = "0.25.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4c/9a/f9cdac4a85d14cfae3e19b5cfbe34d812d1fc16427b5083ef564df47f4ca/bashkit-0.24.0.tar.gz", hash = "sha256:4b126dd292dac876d00eea58d130789dcf8319ed4fe61f45c646e05548c760a1", size = 13139128, upload-time = "2026-12-11T17:25:47.994Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/68/68dcc0bce279c10dc0c46f9ba83dadfaf94dfa3655e3c0614f183f31da4b/bashkit-0.25.0.tar.gz", hash = "sha256:bc3c1d77bc593039ee810f98020a5426d109c0f102f4dfa73d9d211020521b04", size = 13231630, upload-time = "2026-12-23T07:36:18.61Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b5/88/cca21d0541e9d3ed6c486e96ab500476d296cff66dea30f79419300f91c9/bashkit-0.24.0-cp39-abi3-pyemscripten_2025_0_wasm32.whl", hash = "sha256:8c91d9792e34323efde07e022650d724c9f5de50b748e914793c9c53835a17cc", size = 8329294, upload-time = "2026-12-11T17:25:41.849Z" },
-    { url = "https://files.pythonhosted.org/packages/38/d1/990195526d613784c1e981a1631b3210483abd613f81d680bf3d0d2123e0/bashkit-0.24.0-cp39-abi3-win_amd64.whl", hash = "sha256:e1e9eec6d212b710bed7dcd216e8c39656069d139f19084a9631e188e6e81ec7", size = 20740429, upload-time = "2026-12-11T17:25:44.86Z" },
+    { url = "https://files.pythonhosted.org/packages/56/56/57ff1a214bf835c0c93d249e8b4e2608491b0d4c5b9e522548de94e39c8f/bashkit-0.25.0-cp39-abi3-pyemscripten_2025_0_wasm32.whl", hash = "sha256:df25f899c9a09ba37cf8b5db949bbdedfe26cf502786218ed9300718a43a39c4", size = 8392842, upload-time = "2026-12-23T07:36:14.09Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/dd/67cbfd3027a958acbffbb442151e005d49070d9b4b35f80e0fb09f4aa44d/bashkit-0.25.0-cp39-abi3-win_amd64.whl", hash = "sha256:b0701473ee28e81d6b0b3151cd717d23b314ba7504b21633e956862bbf0630b3", size = 20767900, upload-time = "2026-12-23T07:36:16.269Z" },
 ]
 
 [[package]]
