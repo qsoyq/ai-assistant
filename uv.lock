@@ -3606,11 +3606,11 @@ wheels = [
 
 [[package]]
 name = "types-xmltodict"
-version = "1.1.1.20261220"
+version = "1.1.1.20261230"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4d/ed/74078169cfae9c20ae6db843a6e45b2e95966ec3853255b2664266097e7a/types_xmltodict-1.1.1.20261220.tar.gz", hash = "sha256:2c749e1ce2b1c1337deae75554e830ca1b0e066ba3957a87d1114b38750fadf6", size = 9775, upload-time = "2026-12-20T07:18:01.262Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/15/da/78f070743b020746ced37f3e67e68e4065010099b4d2cb2fb912e59a4afd/types_xmltodict-1.1.1.20261230.tar.gz", hash = "sha256:6d3d13ec9b247f24b4f600baf9fd941240d1ca2364742c4fe306f6d8fde90467", size = 9846, upload-time = "2026-12-30T08:46:02.41Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/11/e23aca9047b25bdaa36386b06d62fa0707fc9713ae1fcd8ed1c764265023/types_xmltodict-1.1.1.20261220-py3-none-any.whl", hash = "sha256:3bb67483454bcfc06065b5a6a7169992c34ba5cc9d7825492f40fda12b4cca53", size = 8751, upload-time = "2026-12-20T07:18:00.544Z" },
+    { url = "https://files.pythonhosted.org/packages/f4/ea/49ce76dc26c411381b027bbb11d4bfb347055b95999657e4b2ec1bbccfc6/types_xmltodict-1.1.1.20261230-py3-none-any.whl", hash = "sha256:c08e12612339d5d07523e02d3f626dce25a5e0ca3e53d9f0e8e1f38b570012f7", size = 8749, upload-time = "2026-12-30T08:46:01.718Z" },
 ]
 
 [[package]]
